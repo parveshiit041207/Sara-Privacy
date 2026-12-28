@@ -477,3 +477,30 @@ button:disabled {
   color: var(--muted);
   font-size: 0.92rem;
 }
+
+/* Links between the policy pages */
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: 0.9rem;
+  font-size: 0.95rem;
+}
+
+.site-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: #fff;
+  border-bottom-color: #fff;
+}
+
+.site-nav a:focus-visible {
+  outline-color: #fff;
+}
