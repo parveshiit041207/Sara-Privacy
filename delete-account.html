@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://owerfjpxacehjbstqnxy.supabase.co https://sara-backend-epyx.onrender.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Ask for your Sara: All-in-One Home Services account to be deleted.">
+  <title>Delete your account · Sara: All-in-One Home Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="delete-account.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to the form</a>
+
+  <header class="site-header">
+    <div class="inner">
+      <span class="brand"><span class="brand-mark" aria-hidden="true">S</span>Sara</span>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="delete-account.html" aria-current="page">Delete your account</a>
+      </nav>
+      <h1>Delete your account</h1>
+      <p class="app-name">Sara: All-in-One Home Services (Android app)</p>
+    </div>
+  </header>
+
+  <main id="content" class="steps">
+    <section class="card" aria-labelledby="what-h">
+      <h2 id="what-h">What happens</h2>
+      <ul>
+        <li>Your sign-in, profile, saved addresses, notifications and push tokens are deleted.</li>
+        <li>Street addresses, map locations, notes and review comments are removed from your past bookings.</li>
+        <li>Invoices, payments and booking records are kept for accounting, without your name, contact details
+          or street address.</li>
+        <li>If a booking is in progress (or, for workers, a job, unsettled cash or a settlement under review), your
+          request waits and the account is deleted automatically once it is finished. Nothing is cancelled for you.</li>
+      </ul>
+      <p>Deletion cannot be undone. You do not need the app installed to use this page. Read the full details in our
+        <a href="index.html#delete">Privacy Policy</a>.</p>
+    </section>
+
+    <section class="card" id="step-email" aria-labelledby="email-h">
+      <h2 id="email-h">1. Confirm your email</h2>
+      <p>Enter the email address of your Sara account. We will send a one-time code to it, to check that the
+        account is yours. We do not create an account if none exists.</p>
+      <label for="email">Email address</label>
+      <input id="email" type="email" autocomplete="email" inputmode="email" required>
+      <div class="actions"><button id="send" type="button">Send code</button></div>
+      <p class="hint">Signed up with Google? Use your Google email address. The code arrives in that inbox.</p>
+    </section>
+
+    <section class="card" id="step-code" aria-labelledby="code-h" hidden>
+      <h2 id="code-h">2. Enter the code</h2>
+      <label for="code">Code from the email</label>
+      <input id="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required>
+      <div class="actions">
+        <button id="verify" type="button">Continue</button>
+        <button id="restart" class="secondary" type="button">Use another email</button>
+      </div>
+    </section>
+
+    <section class="card" id="step-confirm" aria-labelledby="confirm-h" hidden>
+      <h2 id="confirm-h">3. Delete the account</h2>
+      <p id="account-line"></p>
+      <label class="check"><input id="understand" type="checkbox"> I understand that my account will be
+        permanently deleted and this cannot be undone.</label>
+      <div class="actions"><button id="delete" class="danger" type="button" disabled>Delete my account</button></div>
+    </section>
+
+    <section class="card" id="step-pending" aria-labelledby="pending-h" hidden>
+      <h2 id="pending-h">Request saved</h2>
+      <p>Your account will be deleted automatically once these are finished:</p>
+      <ul id="blockers"></ul>
+      <p>You can keep using the app until then. To withdraw the request, open the app and go to Profile, Account
+        settings, Delete account, or email us.</p>
+    </section>
+
+    <section class="card" id="step-done" aria-labelledby="done-h" hidden>
+      <h2 id="done-h">Account deleted</h2>
+      <p>Your Sara account has been deleted and you have been signed out on all devices.</p>
+    </section>
+
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <section class="card" aria-labelledby="other-h">
+      <h2 id="other-h">Other ways to ask</h2>
+      <ul>
+        <li><strong>In the app:</strong> Profile, then Account settings, then Delete account.</li>
+        <li><strong>By email:</strong> write to
+          <a href="mailto:saratradingcomp@gmail.com?subject=Delete%20my%20Sara%20account">saratradingcomp@gmail.com</a>
+          from the email address of your Sara account, with the subject "Delete my Sara account".</li>
+      </ul>
+      <p class="hint">We act on an email request only when it comes from the account's own email address. If it comes
+        from another address, we will ask you to write from your account's address or to use this page.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>© 2026 SARA IMPORT AND TRADE.
+        This page uses no cookies, trackers or analytics. Your code and sign-in exist only in this tab and are
+        forgotten when you close it.
+        <a href="index.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+    </div>
+  </footer>
+</body>
+</html>
